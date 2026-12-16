@@ -1,16 +1,18 @@
 # MiProyectoSEO — Plataforma Web y Marketplace de Servicios SEO
 
+> **Contexto del proyecto (Archivo — 2023):** Esta plataforma fue desarrollada originalmente en **2023** con PHP nativo, enfocada en resolver un flujo comercial completo de extremo a extremo. Se mantiene publicada como referencia histórica de mi evolución técnica y no refleja la arquitectura ni los estándares (Clean Architecture, SOLID, desacoplamiento y CI/CD) que aplico en mis proyectos actuales.
+
 Plataforma web desarrollada en **PHP** para la gestión y contratación de servicios de posicionamiento web y SEO (**MiProyectoSEO**). Incluye sitio institucional, catálogo dinámico de planes y packs SEO, flujo de contratación/checkout, área de clientes con panel de gestión, generación de comprobantes en PDF y sistema de notificaciones por correo.
 
 ---
 
 ## Características principales
 
-- **Catálogo de servicios y packs SEO**: Planes configurables en [`assets/json/packs.json`](assets/json/packs.json) (SEO Local, Auditoría Técnica, Contenidos y Keywords, Optimización On-Page, Limpieza de Enlaces y Consultoría).
-- **Rutas amigables con Apache**: Reescritura de URLs en [`.htaccess`](.htaccess) (`/planes`, `/nosotros`, `/herramientas`, `/contacto`, `/area-clientes`, `/panel-cliente`, `/contratar/servicio/...`).
+- **Catálogo de servicios y packs SEO**: Planes configurables desde [`assets/json/packs.json`](assets/json/packs.json) (SEO Local, Auditoría Técnica, Contenidos y Keywords, Optimización On-Page, Limpieza de Enlaces y Consultoría).
+- **Rutas amigables con Apache**: Reescritura de URLs mediante [`.htaccess`](.htaccess) (`/planes`, `/nosotros`, `/herramientas`, `/contacto`, `/area-clientes`, `/panel-cliente`, `/contratar/servicio/...`).
 - **Área y panel de clientes**: Registro, inicio de sesión y panel de seguimiento en [`views/clients/`](views/clients/).
 - **Flujo de pago y checkout**: Integración preparada para Stripe (con modo demo en local cuando no se define `STRIPE_SECRET_KEY`) en [`php/controller/payments/`](php/controller/payments/).
-- **Generación de PDF y envío de correos**: Soporte para generación de documentos con `dompdf/dompdf` en [`php/pdf/`](php/pdf/) y envío de emails mediante SMTP / `mailersend/mailersend` en [`php/email/`](php/email/).
+- **Generación de PDF y envío de correos**: Emisión de comprobantes con `dompdf/dompdf` en [`php/pdf/`](php/pdf/) y envío de emails mediante SMTP / `mailersend/mailersend` en [`php/email/`](php/email/).
 
 ---
 
@@ -35,7 +37,6 @@ market/
     ├── email/              # Envío y validación de correos
     └── pdf/                # Plantillas y generación de PDFs
 ```
-
 ---
 
 ## Requisitos e instalación local
