@@ -6,6 +6,8 @@ Plataforma web desarrollada en **PHP** para la gestión y contratación de servi
 
 ---
 
+DEMO WEB -> [https://mivchadev.cloud/demos/market/](https://mivchadev.cloud/demos/market/)
+
 ## Características principales
 
 - **Catálogo de servicios y packs SEO**: Planes configurables desde [`assets/json/packs.json`](assets/json/packs.json) (SEO Local, Auditoría Técnica, Contenidos y Keywords, Optimización On-Page, Limpieza de Enlaces y Consultoría).
