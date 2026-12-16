@@ -1,0 +1,28 @@
+# Environment files
+.env
+.env.*
+*.env
+php/.env
+php/.env.*
+!php/.env.example
+
+# Dependencies
+vendor/
+php/vendor/
+node_modules/
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editors
+.vscode/
+.idea/
+*.sublime-*

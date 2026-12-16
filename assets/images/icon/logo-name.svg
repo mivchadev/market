@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="40" viewBox="0 0 210 40" fill="none">
+  <rect x="2" y="4" width="32" height="32" rx="9" fill="#5452D6"/>
+  <path d="M10 25L15.5 19.5L19.5 23L26 15" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21.5 15H26V19.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="44" y="26" fill="#F3F4F6" font-family="Poppins, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.3">MiProyectoSEO</text>
+</svg>

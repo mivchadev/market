@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="185" height="48" viewBox="0 0 185 48" fill="none">
+  <rect x="1" y="1" width="183" height="46" rx="23" fill="#1C212B" stroke="#2A303E" stroke-width="1.5"/>
+  <circle cx="28" cy="24" r="10" fill="#34A87B" fill-opacity="0.16"/>
+  <path d="M22 28L26 24L29 26.5L34 20" stroke="#34A87B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="48" y="29" fill="#F3F4F6" font-family="Poppins, system-ui, sans-serif" font-size="14" font-weight="600">Contenidos</text>
+</svg>

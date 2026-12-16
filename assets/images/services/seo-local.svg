@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" rx="16" fill="#1C212B" stroke="#2A303E" stroke-width="2"/>
+  <path d="M40 70H440M40 135H440M40 200H440M120 30V240M240 30V240M360 30V240" stroke="#9CA3AF" stroke-opacity="0.12" stroke-width="1.5"/>
+  <circle cx="240" cy="135" r="76" fill="#5452D6" fill-opacity="0.12"/>
+  <path d="M240 60C212.386 60 190 82.3858 190 110C190 147.5 240 200 240 200C240 200 290 147.5 290 110C290 82.3858 267.614 60 240 60Z" fill="#5452D6"/>
+  <circle cx="240" cy="108" r="18" fill="#161A22"/>
+  <circle cx="240" cy="108" r="7" fill="#F3F4F6"/>
+  <rect x="64" y="198" width="118" height="36" rx="10" fill="#161A22" stroke="#2A303E"/>
+  <circle cx="84" cy="216" r="6" fill="#34A87B"/>
+  <rect x="98" y="212" width="68" height="8" rx="4" fill="#F3F4F6" fill-opacity="0.8"/>
+  <rect x="302" y="42" width="124" height="36" rx="10" fill="#161A22" stroke="#2A303E"/>
+  <circle cx="322" cy="60" r="6" fill="#6BA4D9"/>
+  <rect x="336" y="56" width="74" height="8" rx="4" fill="#F3F4F6" fill-opacity="0.8"/>
+</svg>

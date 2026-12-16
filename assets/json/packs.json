@@ -1,0 +1,193 @@
+[
+    {
+        "name": "seo-local",
+        "title": "SEO Local & Visibilidad Geográfica",
+        "image": "seo-local.svg",
+        "prices": [
+            {
+                "name": "loc-10",
+                "quantity": 10,
+                "value": 40,
+                "before": null
+            },
+            {
+                "name": "loc-25",
+                "quantity": 25,
+                "value": 85,
+                "before": 100
+            },
+            {
+                "name": "loc-50",
+                "quantity": 50,
+                "value": 165,
+                "before": 200
+            },
+            {
+                "name": "loc-75",
+                "quantity": 75,
+                "value": 220,
+                "before": 250
+            },
+            {
+                "name": "loc-100",
+                "quantity": 100,
+                "value": 275,
+                "before": 300
+            },
+            {
+                "name": "loc-200",
+                "quantity": 200,
+                "value": 475,
+                "before": 500
+            }
+        ]
+    },
+    {
+        "name": "auditoria-tecnica",
+        "title": "Auditoría SEO & Análisis Técnico",
+        "image": "auditoria-tecnica.svg",
+        "prices": [
+            {
+                "name": "aud-10",
+                "quantity": 10,
+                "value": 90,
+                "before": null
+            },
+            {
+                "name": "aud-25",
+                "quantity": 25,
+                "value": 200,
+                "before": 220
+            },
+            {
+                "name": "aud-50",
+                "quantity": 50,
+                "value": 380,
+                "before": 400
+            },
+            {
+                "name": "aud-75",
+                "quantity": 75,
+                "value": 520,
+                "before": 540
+            },
+            {
+                "name": "aud-100",
+                "quantity": 100,
+                "value": 680,
+                "before": 700
+            },
+            {
+                "name": "aud-200",
+                "quantity": 200,
+                "value": 950,
+                "before": 970
+            }
+        ]
+    },
+    {
+        "name": "contenidos-keywords",
+        "title": "Estrategia de Contenidos & Keywords",
+        "image": "contenidos-keywords.svg",
+        "prices": [
+            {
+                "name": "cnt-10",
+                "quantity": 10,
+                "value": 90,
+                "before": null
+            },
+            {
+                "name": "cnt-25",
+                "quantity": 25,
+                "value": 200,
+                "before": 220
+            },
+            {
+                "name": "cnt-50",
+                "quantity": 50,
+                "value": 380,
+                "before": 400
+            },
+            {
+                "name": "cnt-75",
+                "quantity": 75,
+                "value": 520,
+                "before": 540
+            },
+            {
+                "name": "cnt-100",
+                "quantity": 100,
+                "value": 680,
+                "before": 700
+            },
+            {
+                "name": "cnt-200",
+                "quantity": 200,
+                "value": 950,
+                "before": 970
+            }
+        ]
+    },
+    {
+        "name": "optimizacion-onpage",
+        "title": "Optimización On-Page",
+        "image": "optimizacion-onpage.svg",
+        "prices": [
+            {
+                "name": "onp-5",
+                "quantity": 5,
+                "value": 50,
+                "before": null
+            },
+            {
+                "name": "onp-10",
+                "quantity": 10,
+                "value": 95,
+                "before": 115
+            },
+            {
+                "name": "onp-15",
+                "quantity": 15,
+                "value": 140,
+                "before": 160
+            },
+            {
+                "name": "onp-20",
+                "quantity": 20,
+                "value": 180,
+                "before": 200
+            }
+        ]
+    },
+    {
+        "name": "limpieza-enlaces",
+        "title": "Limpieza de Enlaces & Penalizaciones",
+        "image": "limpieza-enlaces.svg",
+        "prices": [
+            {
+                "name": "lnk-1",
+                "quantity": 1,
+                "value": 10,
+                "before": null
+            },
+            {
+                "name": "lnk-5",
+                "quantity": 5,
+                "value": 45,
+                "before": 65
+            },
+            {
+                "name": "lnk-10",
+                "quantity": 10,
+                "value": 80,
+                "before": 100
+            },
+            {
+                "name": "lnk-20",
+                "quantity": 20,
+                "value": 150,
+                "before": 170
+            }
+        ]
+    }
+]
